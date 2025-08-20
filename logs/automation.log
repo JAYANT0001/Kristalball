@@ -1,0 +1,176 @@
+2025-08-18 00:32:55.191 [main] INFO  com.jayant.automation.Utils.Logger - Setting up WebDriver for Drinks page tests
+2025-08-18 00:32:57.719 [main] INFO  com.jayant.automation.Utils.Logger - WebDriver initialized successfully
+2025-08-18 00:32:57.726 [main] INFO  com.jayant.automation.Utils.Logger - Starting Drinks page test
+2025-08-18 00:32:59.537 [main] ERROR com.jayant.automation.Utils.Logger - Error during drinks page test
+org.openqa.selenium.WebDriverException: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=139.0.7258.128)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [09f7c95ee288a9a1d0350d460656d3dc, get {url=https://your-application-url.com/drinks}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.128, chrome: {chromedriverVersion: 139.0.7258.68 (40ff94600b6e..., userDataDir: C:\Users\thaku\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53224}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53224/devtoo..., se:cdpVersion: 139.0.7258.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 09f7c95ee288a9a1d0350d460656d3dc
+	at jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[?:?]
+	at java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502) ~[?:?]
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:486) ~[?:?]
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167) ~[selenium-remote-driver-4.23.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138) ~[selenium-remote-driver-4.23.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50) ~[selenium-remote-driver-4.23.0.jar:?]
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190) ~[selenium-remote-driver-4.23.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216) ~[selenium-remote-driver-4.23.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174) ~[selenium-remote-driver-4.23.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527) ~[selenium-remote-driver-4.23.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:302) ~[selenium-remote-driver-4.23.0.jar:?]
+	at com.jayant.automation.DrinksTest.testDrinksPage(DrinksTest.java:29) ~[test-classes/:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134) ~[testng-7.10.2.jar:7.10.2]
+	at java.util.ArrayList.forEach(ArrayList.java:1596) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:739) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestRunner.run(TestRunner.java:614) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuites(TestNG.java:1112) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.run(TestNG.java:1079) [testng-7.10.2.jar:7.10.2]
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65) [testng-rt.jar:?]
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105) [testng-rt.jar:?]
+2025-08-18 00:32:59.550 [main] INFO  com.jayant.automation.Utils.Logger - Cleaning up after Drinks page tests
+2025-08-18 00:32:59.668 [main] INFO  com.jayant.automation.Utils.Logger - Browser closed successfully
+2025-08-18 00:33:56.696 [main] INFO  com.jayant.automation.Utils.Logger - Setting up WebDriver for Home page tests
+2025-08-18 00:33:58.550 [main] INFO  com.jayant.automation.Utils.Logger - WebDriver initialized successfully
+2025-08-18 00:33:58.559 [main] INFO  com.jayant.automation.Utils.Logger - Starting Home page test
+2025-08-18 00:33:59.699 [main] INFO  com.jayant.automation.Utils.Logger - Cleaning up after Home page tests
+2025-08-18 00:33:59.825 [main] INFO  com.jayant.automation.Utils.Logger - Browser closed successfully
+2025-08-18 00:50:08.129 [main] INFO  com.jayant.automation.Utils.Logger - Setting up WebDriver for Home page tests
+2025-08-18 00:50:24.148 [main] INFO  com.jayant.automation.Utils.Logger - WebDriver initialized successfully
+2025-08-18 00:50:24.188 [main] INFO  com.jayant.automation.Utils.Logger - Starting Home page test
+2025-08-18 00:50:24.752 [main] INFO  com.jayant.automation.Utils.Logger - Cleaning up after Home page tests
+2025-08-18 00:50:25.561 [main] INFO  com.jayant.automation.Utils.Logger - Browser closed successfully
+2025-08-18 00:51:00.638 [main] INFO  com.jayant.automation.Utils.Logger - Setting up WebDriver for Drinks page tests
+2025-08-18 00:51:03.763 [main] INFO  com.jayant.automation.Utils.Logger - WebDriver initialized successfully
+2025-08-18 00:51:03.860 [main] INFO  com.jayant.automation.Utils.Logger - Starting Drinks page test
+2025-08-18 00:51:04.306 [main] INFO  com.jayant.automation.Utils.Logger - Cleaning up after Drinks page tests
+2025-08-18 00:51:05.187 [main] INFO  com.jayant.automation.Utils.Logger - Browser closed successfully
+2025-08-18 12:18:41.522 [main] INFO  com.jayant.automation.Utils.Logger - Setting up WebDriver for Drinks page tests
+2025-08-18 12:18:49.401 [main] INFO  com.jayant.automation.Utils.Logger - WebDriver initialized successfully
+2025-08-18 12:18:49.489 [main] INFO  com.jayant.automation.Utils.Logger - Starting Drinks page test
+2025-08-18 12:18:50.017 [main] INFO  com.jayant.automation.Utils.Logger - Cleaning up after Drinks page tests
+2025-08-18 12:18:51.580 [main] INFO  com.jayant.automation.Utils.Logger - Browser closed successfully
+2025-08-18 12:51:33.176 [main] INFO  com.jayant.automation.BaseTest - Extent Report initialized at: C:\Users\jayant pawar\OneDrive\Desktop\Practise\automationInterview/reports/ExtentReport.html
+2025-08-18 12:52:04.610 [main] INFO  com.jayant.automation.BaseTest - Extent Report flushed
+2025-08-18 12:57:29.089 [main] INFO  com.jayant.automation.BaseTest - Extent Report initialized at: C:\Users\jayant pawar\OneDrive\Desktop\Practise\automationInterview/reports/ExtentReport.html
+2025-08-18 12:57:31.513 [main] INFO  com.jayant.automation.BaseTest - Test started: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 12:57:31.649 [main] ERROR com.jayant.automation.BaseTest - Test Failed: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 12:57:32.018 [main] INFO  com.jayant.automation.BaseTest - Extent Report flushed
+2025-08-18 12:58:38.150 [main] INFO  com.jayant.automation.BaseTest - Extent Report initialized at: C:\Users\jayant pawar\OneDrive\Desktop\Practise\automationInterview/reports/ExtentReport.html
+2025-08-18 12:58:40.243 [main] INFO  com.jayant.automation.BaseTest - Test started: continueWithoutSignIn_shouldPass
+2025-08-18 12:58:40.337 [main] ERROR com.jayant.automation.BaseTest - Test Failed: continueWithoutSignIn_shouldPass
+2025-08-18 12:58:40.710 [main] INFO  com.jayant.automation.BaseTest - Extent Report flushed
+2025-08-18 13:28:01.036 [main] INFO  com.jayant.automation.BaseTest - Extent Report initialized at: C:\Users\jayant pawar\OneDrive\Desktop\Practise\automationInterview/reports/ExtentReport.html
+2025-08-18 13:28:01.040 [main] INFO  com.jayant.automation.BaseTest - Extent Report initialized at: C:\Users\jayant pawar\OneDrive\Desktop\Practise\automationInterview/reports/ExtentReport.html
+2025-08-18 13:28:08.415 [main] INFO  com.jayant.automation.BaseTest - Test started: testHomePage
+2025-08-18 13:28:08.415 [main] INFO  com.jayant.automation.Utils.Logger - Starting Home page test
+2025-08-18 13:28:10.589 [main] INFO  com.jayant.automation.BaseTest - Test Passed: testHomePage
+2025-08-18 13:28:11.285 [main] INFO  com.jayant.automation.BaseTest - Browser closed for test: testHomePage
+2025-08-18 13:28:12.916 [main] INFO  com.jayant.automation.BaseTest - Test started: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:28:13.313 [main] ERROR com.jayant.automation.BaseTest - Test Failed: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:28:13.927 [main] INFO  com.jayant.automation.BaseTest - Screenshot saved at: screenshots/verifyAlcoholTypesNavigation_shouldPass_20250818_132813.png
+2025-08-18 13:28:14.646 [main] INFO  com.jayant.automation.BaseTest - Browser closed for test: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:28:16.341 [main] INFO  com.jayant.automation.BaseTest - Test started: continueWithoutSignIn_shouldPass
+2025-08-18 13:28:18.124 [main] ERROR com.jayant.automation.BaseTest - Test Failed: continueWithoutSignIn_shouldPass
+2025-08-18 13:28:19.953 [main] INFO  com.jayant.automation.BaseTest - Screenshot saved at: screenshots/continueWithoutSignIn_shouldPass_20250818_132818.png
+2025-08-18 13:28:21.369 [main] INFO  com.jayant.automation.BaseTest - Test started: submitValidFeedback_shouldPass
+2025-08-18 13:28:22.680 [main] ERROR com.jayant.automation.BaseTest - Test Failed: submitValidFeedback_shouldPass
+2025-08-18 13:28:23.499 [main] INFO  com.jayant.automation.BaseTest - Screenshot saved at: screenshots/submitValidFeedback_shouldPass_20250818_132822.png
+2025-08-18 13:28:24.021 [main] INFO  com.jayant.automation.BaseTest - Extent Report flushed
+2025-08-18 13:28:24.202 [main] INFO  com.jayant.automation.BaseTest - Extent Report flushed
+2025-08-18 13:32:01.142 [main] INFO  com.jayant.automation.BaseTest - Extent Report initialized at: C:\Users\jayant pawar\OneDrive\Desktop\Practise\automationInterview/reports/ExtentReport.html
+2025-08-18 13:32:03.322 [main] INFO  com.jayant.automation.BaseTest - Test started: testHomePage
+2025-08-18 13:32:03.334 [main] INFO  com.jayant.automation.Utils.Logger - Starting Home page test
+2025-08-18 13:32:04.758 [main] INFO  com.jayant.automation.BaseTest - Test Passed: testHomePage
+2025-08-18 13:32:05.560 [main] INFO  com.jayant.automation.BaseTest - Browser closed for test: testHomePage
+2025-08-18 13:32:07.502 [main] INFO  com.jayant.automation.BaseTest - Test started: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:32:07.859 [main] ERROR com.jayant.automation.BaseTest - Test Failed: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:32:08.453 [main] INFO  com.jayant.automation.BaseTest - Screenshot saved at: screenshots/verifyAlcoholTypesNavigation_shouldPass_20250818_133207.png
+2025-08-18 13:32:09.257 [main] INFO  com.jayant.automation.BaseTest - Browser closed for test: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:32:10.484 [main] INFO  com.jayant.automation.BaseTest - Test started: continueWithoutSignIn_shouldPass
+2025-08-18 13:32:10.799 [main] ERROR com.jayant.automation.BaseTest - Test Failed: continueWithoutSignIn_shouldPass
+2025-08-18 13:32:11.339 [main] INFO  com.jayant.automation.BaseTest - Screenshot saved at: screenshots/continueWithoutSignIn_shouldPass_20250818_133210.png
+2025-08-18 13:32:12.810 [main] INFO  com.jayant.automation.BaseTest - Test started: submitValidFeedback_shouldPass
+2025-08-18 13:32:13.132 [main] ERROR com.jayant.automation.BaseTest - Test Failed: submitValidFeedback_shouldPass
+2025-08-18 13:32:13.776 [main] INFO  com.jayant.automation.BaseTest - Screenshot saved at: screenshots/submitValidFeedback_shouldPass_20250818_133213.png
+2025-08-18 13:32:14.217 [main] INFO  com.jayant.automation.BaseTest - Extent Report flushed
+2025-08-18 13:36:51.399 [main] INFO  com.jayant.automation.BaseTest - Extent Report initialized at: C:\Users\jayant pawar\OneDrive\Desktop\Practise\automationInterview/reports/ExtentReport.html
+2025-08-18 13:36:58.356 [main] INFO  com.jayant.automation.BaseTest - Test started: testHomePage
+2025-08-18 13:36:58.359 [main] INFO  com.jayant.automation.Utils.Logger - Starting Home page test
+2025-08-18 13:36:58.689 [main] INFO  com.jayant.automation.BaseTest - Test Passed: testHomePage
+2025-08-18 13:36:59.637 [main] INFO  com.jayant.automation.BaseTest - Browser closed for test: testHomePage
+2025-08-18 13:36:59.906 [main] INFO  com.jayant.automation.BaseTest - Extent Report flushed
+2025-08-18 13:37:43.875 [main] INFO  com.jayant.automation.BaseTest - Extent Report initialized at: C:\Users\jayant pawar\OneDrive\Desktop\Practise\automationInterview/reports/ExtentReport.html
+2025-08-18 13:37:45.735 [main] INFO  com.jayant.automation.BaseTest - Test started: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:37:47.057 [main] ERROR com.jayant.automation.BaseTest - Test Failed: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:37:47.595 [main] INFO  com.jayant.automation.BaseTest - Screenshot saved at: screenshots/verifyAlcoholTypesNavigation_shouldPass_20250818_133747.png
+2025-08-18 13:37:48.471 [main] INFO  com.jayant.automation.BaseTest - Browser closed for test: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:37:50.432 [main] INFO  com.jayant.automation.BaseTest - Test started: continueWithoutSignIn_shouldPass
+2025-08-18 13:37:51.561 [main] ERROR com.jayant.automation.BaseTest - Test Failed: continueWithoutSignIn_shouldPass
+2025-08-18 13:37:52.173 [main] INFO  com.jayant.automation.BaseTest - Screenshot saved at: screenshots/continueWithoutSignIn_shouldPass_20250818_133751.png
+2025-08-18 13:37:52.466 [main] INFO  com.jayant.automation.BaseTest - Extent Report flushed
+2025-08-18 13:42:45.847 [main] INFO  com.jayant.automation.BaseTest - Extent Report initialized at: C:\Users\jayant pawar\OneDrive\Desktop\Practise\automationInterview/reports/ExtentReport.html
+2025-08-18 13:42:48.215 [main] INFO  com.jayant.automation.BaseTest - Test started: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:42:49.578 [main] ERROR com.jayant.automation.BaseTest - Test Failed: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:42:50.075 [main] INFO  com.jayant.automation.BaseTest - Screenshot saved at: screenshots/verifyAlcoholTypesNavigation_shouldPass_20250818_134249.png
+2025-08-18 13:42:50.834 [main] INFO  com.jayant.automation.BaseTest - Browser closed for test: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:42:52.234 [main] INFO  com.jayant.automation.BaseTest - Test started: continueWithoutSignIn_shouldPass
+2025-08-18 13:42:53.497 [main] ERROR com.jayant.automation.BaseTest - Test Failed: continueWithoutSignIn_shouldPass
+2025-08-18 13:42:53.982 [main] INFO  com.jayant.automation.BaseTest - Screenshot saved at: screenshots/continueWithoutSignIn_shouldPass_20250818_134253.png
+2025-08-18 13:42:54.378 [main] INFO  com.jayant.automation.BaseTest - Extent Report flushed
+2025-08-18 13:48:47.655 [main] INFO  com.jayant.automation.BaseTest - Extent Report initialized at: C:\Users\jayant pawar\OneDrive\Desktop\Practise\automationInterview/reports/ExtentReport.html
+2025-08-18 13:48:51.345 [main] INFO  com.jayant.automation.BaseTest - Test started: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:48:53.435 [main] INFO  com.jayant.automation.BaseTest - Test Passed: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:48:54.289 [main] INFO  com.jayant.automation.BaseTest - Browser closed for test: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:48:56.131 [main] INFO  com.jayant.automation.BaseTest - Test started: continueWithoutSignIn_shouldPass
+2025-08-18 13:48:56.557 [main] ERROR com.jayant.automation.BaseTest - Test Failed: continueWithoutSignIn_shouldPass
+2025-08-18 13:48:56.676 [main] INFO  com.jayant.automation.BaseTest - Screenshot saved at: screenshots/continueWithoutSignIn_shouldPass_20250818_134856.png
+2025-08-18 13:48:57.105 [main] INFO  com.jayant.automation.BaseTest - Extent Report flushed
+2025-08-18 13:52:46.482 [main] INFO  com.jayant.automation.BaseTest - Extent Report initialized at: C:\Users\jayant pawar\OneDrive\Desktop\Practise\automationInterview/reports/ExtentReport.html
+2025-08-18 13:52:48.737 [main] INFO  com.jayant.automation.BaseTest - Test started: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:52:51.883 [main] INFO  com.jayant.automation.BaseTest - Test Passed: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:52:52.668 [main] INFO  com.jayant.automation.BaseTest - Browser closed for test: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:52:54.031 [main] INFO  com.jayant.automation.BaseTest - Test started: continueWithoutSignIn_shouldPass
+2025-08-18 13:52:55.888 [main] INFO  com.jayant.automation.BaseTest - Test Passed: continueWithoutSignIn_shouldPass
+2025-08-18 13:52:56.663 [main] INFO  com.jayant.automation.BaseTest - Browser closed for test: continueWithoutSignIn_shouldPass
+2025-08-18 13:52:56.908 [main] INFO  com.jayant.automation.BaseTest - Extent Report flushed
+2025-08-18 13:54:24.640 [main] INFO  com.jayant.automation.BaseTest - Extent Report initialized at: C:\Users\jayant pawar\OneDrive\Desktop\Practise\automationInterview/reports/ExtentReport.html
+2025-08-18 13:54:26.463 [main] INFO  com.jayant.automation.BaseTest - Test started: testHomePage
+2025-08-18 13:54:26.467 [main] INFO  com.jayant.automation.Utils.Logger - Starting Home page test
+2025-08-18 13:54:26.955 [main] INFO  com.jayant.automation.BaseTest - Test Passed: testHomePage
+2025-08-18 13:54:27.775 [main] INFO  com.jayant.automation.BaseTest - Browser closed for test: testHomePage
+2025-08-18 13:54:29.029 [main] INFO  com.jayant.automation.BaseTest - Test started: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:54:31.053 [main] INFO  com.jayant.automation.BaseTest - Test Passed: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:54:31.743 [main] INFO  com.jayant.automation.BaseTest - Browser closed for test: verifyAlcoholTypesNavigation_shouldPass
+2025-08-18 13:54:32.930 [main] INFO  com.jayant.automation.BaseTest - Test started: continueWithoutSignIn_shouldPass
+2025-08-18 13:54:34.704 [main] INFO  com.jayant.automation.BaseTest - Test Passed: continueWithoutSignIn_shouldPass
+2025-08-18 13:54:35.438 [main] INFO  com.jayant.automation.BaseTest - Browser closed for test: continueWithoutSignIn_shouldPass
+2025-08-18 13:54:36.645 [main] INFO  com.jayant.automation.BaseTest - Test started: submitValidFeedback_shouldPass
+2025-08-18 13:54:44.023 [main] INFO  com.jayant.automation.BaseTest - Test Passed: submitValidFeedback_shouldPass
+2025-08-18 13:54:44.941 [main] INFO  com.jayant.automation.BaseTest - Browser closed for test: submitValidFeedback_shouldPass
+2025-08-18 13:54:45.212 [main] INFO  com.jayant.automation.BaseTest - Extent Report flushed
+2025-08-18 15:31:20.926 [main] INFO  com.jayant.automation.BaseTest - Extent Report initialized at: C:\Users\jayant pawar\OneDrive\Desktop\Practise\automationInterview/reports/ExtentReport.html
+2025-08-18 15:31:38.820 [main] INFO  com.jayant.automation.BaseTest - Test started: testHomePage
+2025-08-18 15:31:38.820 [main] INFO  com.jayant.automation.Utils.Logger - Starting Home page test
+2025-08-18 15:31:39.223 [main] INFO  com.jayant.automation.BaseTest - Test Passed: testHomePage
+2025-08-18 15:31:39.975 [main] INFO  com.jayant.automation.BaseTest - Browser closed for test: testHomePage
+2025-08-18 15:31:40.265 [main] INFO  com.jayant.automation.BaseTest - Extent Report flushed
